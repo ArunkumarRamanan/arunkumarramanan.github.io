@@ -1,0 +1,1 @@
+if(matchMedia('(prefers-reduced-motion: no-preference) and (pointer:fine)').matches){const scene=document.querySelector('.scene');document.addEventListener('pointermove',e=>scene.style.setProperty('--shift',`${(e.clientX/innerWidth-.5)*18}px`))}
