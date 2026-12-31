@@ -12,7 +12,7 @@ rows.forEach((row,index)=>{
    [...choices.children].forEach(item=>item.setAttribute('aria-pressed',String(item===button)));
    result.textContent = row.querySelector('p').textContent;
    figure.querySelectorAll('g').forEach((group,i)=>{
-     group.setAttribute('stroke',i===index?'#ffbb86':'#b599ad');
+     group.setAttribute('stroke',i===index?'#ff512e':'#b599ad');
      group.setAttribute('stroke-width',i===index?'4':'1.5');
    });
  });
@@ -20,3 +20,12 @@ rows.forEach((row,index)=>{
  row.hidden=true;
 });
 choices.firstChild.click();
+choices.addEventListener('keydown', event => {
+ if (!['ArrowLeft','ArrowRight'].includes(event.key)) return;
+ event.preventDefault();
+ const buttons = [...choices.children];
+ const step = event.key === 'ArrowRight' ? 1 : -1;
+ const target = buttons[(buttons.indexOf(event.target)+step+buttons.length)%buttons.length];
+ target.focus();
+ target.click();
+});

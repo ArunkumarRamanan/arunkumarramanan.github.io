@@ -23,7 +23,7 @@
     walk.querySelectorAll('[data-stage]').forEach(g => g.toggleAttribute('data-active',g.dataset.stage === id));
     output.replaceChildren(...Array.from(items[i].querySelectorAll('h3,p'), el => el.cloneNode(true)));
     const j = (i+1)%items.length;
-    next.textContent = j ? `Next: ${label(j)} →` : 'Start again ↺';
+    next.textContent = j ? `Next: ${label(j)} →` : 'Back to query ↺';
     next.onclick = () => select(items[j].id);
     if (update && location.hash !== '#' + id) history.replaceState(null,'','#'+id);
   }
