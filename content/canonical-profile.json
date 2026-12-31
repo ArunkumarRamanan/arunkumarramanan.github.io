@@ -1,0 +1,191 @@
+{
+  "name": "Arunkumar Venkataramanan",
+  "revision": "31 December 2026",
+  "version": "1.0",
+  "headline": "AI Systems Founder & Builder",
+  "location": "Bengaluru, India · Open to remote work and global relocation",
+  "email": "arunkumarramanan@deepbrainz.com",
+  "profiles": {
+    "GitHub": "https://github.com/ArunkumarRamanan",
+    "DeepBrainz on Hugging Face": "https://huggingface.co/DeepBrainz"
+  },
+  "source": "https://github.com/ArunkumarRamanan/arunkumarramanan.github.io/issues/4",
+  "bios": [
+    "I build AI systems for software engineering and research. My focus is the handoff: what does a reviewer need to trust a change or trace an answer?",
+    "At DeepBrainz AI, I lead product and engineering. At DeepBrainz Labs, I study reasoning and evaluation. Those roles meet in a practical question: when should a system stop and ask for a decision?",
+    "My early work spanned software architecture, data and machine learning. In Universal AI I explored how different tasks might share infrastructure. Today I start with a narrower problem: define what a person can check before giving a model more responsibility."
+  ],
+  "roles": [
+    [
+      "Nov 2019 – Present",
+      "Founder, CEO & CPTO · DeepBrainz AI",
+      "Product direction and engineering for agent workflows and research tools."
+    ],
+    [
+      "Jul 2023 – Present",
+      "Founding Research Scientist · DeepBrainz Labs",
+      "Reasoning models, post-training and evaluation."
+    ],
+    [
+      "Apr 2022 – Jun 2026",
+      "Co-Founder · Stealth AI venture",
+      "Research, engineering and product work alongside DeepBrainz."
+    ],
+    [
+      "Jun 2016 – Oct 2019",
+      "Founder & Research Engineer · Stealth AI/ML startup",
+      "Early AI and machine learning research."
+    ],
+    [
+      "Jul 2015 – Sep 2019",
+      "Independent Consultant",
+      "ML systems and software development contracts."
+    ],
+    [
+      "Jun 2013 – Apr 2016",
+      "Independent activity",
+      "Software architecture, data and machine learning, overlapping my studies."
+    ]
+  ],
+  "community": "MIT Technology Review · Global Panelist · Dec 2020 – Aug 2023 · Volunteer participation",
+  "education": "Anna University · B.Tech in Information Technology · Programme 2009–2013 · Last examination appearance Nov 2014 · Certificate issued Jul 2015",
+  "coursework": "IIMBx entrepreneurship coursework · Independent study using Stanford, MIT and Harvard course materials",
+  "certifications": [],
+  "writing": [
+    [
+      "Achieving Product Success: Steps to Successfully Launching a New Product",
+      "https://theproductthinking.wordpress.com/2022/08/15/product-launch-success-steps/",
+      "15 Aug 2022"
+    ],
+    [
+      "Embracing Lean and Agile Methodologies for Product Success: A Guide to DevOps in Tech Product Management",
+      "https://theproductthinking.wordpress.com/2022/07/16/lean-and-agile-product-success-devops/",
+      "16 Jul 2022"
+    ]
+  ],
+  "visual": {
+    "colors": [
+      "#faf9f5",
+      "#142a35",
+      "#006451"
+    ],
+    "type": "Georgia / Arial / monospace",
+    "icon": "/brand/icon.svg",
+    "preview": "/brand/og.png",
+    "portrait": null
+  },
+  "skills": {
+    "Implementation": "Task validation, approval records and runtime integration in AgentFoundry.",
+    "Tools and formats": "Hermes runtime integration, Python test suites and Hugging Face model cards.",
+    "Research interests": "Reasoning, inference, planning, memory, security and human oversight.",
+    "Open measurements": "Agent reliability, retrieval quality and inference cost under comparable workloads."
+  },
+  "projects": [
+    {
+      "slug": "agentfoundry",
+      "title": "AgentFoundry & Autopilot",
+      "status": "Validation MVP · Active integration",
+      "period": "2026",
+      "summary": "Who can accept a software change made by an agent?",
+      "role": "I lead product and engineering, defining the review workflow and guiding the integration of an existing runtime.",
+      "problem": "An agent can finish a task while leaving the reviewer with two unanswered questions: was it allowed to take those actions, and did it actually solve the requested problem? A passing test addresses only part of the second question.",
+      "built": "The AgentFoundry Validation MVP connects a task definition to permissions, approval records and verification. Autopilot is a separate product built on the upstream Hermes runtime. My focus is adapting that foundation to engineering work, not authoring Hermes.",
+      "design": "Start with the requested change and its acceptance criteria. Match each tool action to a permission and route exceptions for approval. After execution, assemble the change, check results and outstanding gaps into a proof packet. A person decides whether to accept it. Keeping permission separate from acceptance lets a reviewer reject a validly authorised but incorrect edit.",
+      "flow": [
+        "Task scope",
+        "Tool approval",
+        "Run checks",
+        "Human review"
+      ],
+      "evidence": "Access-controlled engineering records: the approval authority ledger merged in May and the Validation MVP in July. The December Autopilot integration preserved product-specific behaviour while incorporating an upstream checkpoint. Its Python test report explicitly excludes Desktop and Nix build verification.",
+      "limits": "Integration does not establish deployment. The qualification framework defines checks, not a passing assessment. Frontier Security remains in development.",
+      "next": "A useful review exercise: change the task scope after approval. Can the reviewer tell which actions the old decision covered?",
+      "links": {
+        "Proof packet documentation": "https://docs.agentfoundry.in/proof",
+        "Runtime documentation": "https://docs.agentfoundry.in/runtime"
+      }
+    },
+    {
+      "slug": "deepbrainz-r",
+      "title": "DeepBrainz-R / R1",
+      "status": "Public releases · Experimental variants",
+      "period": "2026",
+      "summary": "How should a developer choose a reasoning model for a repeated tool loop?",
+      "role": "As Founding Research Scientist, I work on reasoning and model evaluation within the DeepBrainz team. The releases are organisation work.",
+      "problem": "A model that answers one prompt well may still fail a repeated task. A malformed tool argument can force a retry; a cheap step can become an expensive sequence. I want to evaluate the whole sequence.",
+      "built": "The R1 family includes downloadable model files and cards for text generation. The supported starting points are the 4B, 2B and 0.6B-v2 release identifiers. Long-context variants and Exp releases are separate research choices. Raw training checkpoints may require merging before inference.",
+      "design": "For a comparison, pin the revision, tokenizer and chat template. Hold tool schemas, prompts and retry budgets fixed. Record invalid calls as well as final answers. Compare elapsed time per accepted task rather than timing only successful generations. This is a proposed evaluation design.",
+      "flow": [
+        "Pin revision",
+        "Fix tools",
+        "Log retries",
+        "Score task"
+      ],
+      "evidence": "The public cards distinguish inference releases from raw training artifacts. Compare the v2 lineup with the experimental checkpoint warning before selecting files.",
+      "limits": "The v2 name is an identifier; card and catalogue size figures differ. Files alone do not settle parameter count, data provenance or comparative performance.",
+      "next": "Would the ordering of candidates change if retries counted against a fixed time budget?",
+      "links": {
+        "DeepBrainz-R1-4B": "https://huggingface.co/DeepBrainz/DeepBrainz-R1-4B",
+        "DeepBrainz-R1-2B": "https://huggingface.co/DeepBrainz/DeepBrainz-R1-2B",
+        "DeepBrainz-R1-0.6B-v2": "https://huggingface.co/DeepBrainz/DeepBrainz-R1-0.6B-v2",
+        "DeepBrainz-R1-0.6B-8K-Exp-ckpt": "https://huggingface.co/DeepBrainz/DeepBrainz-R1-0.6B-8K-Exp-ckpt"
+      }
+    },
+    {
+      "slug": "lexopedia",
+      "title": "Lexopedia AI",
+      "status": "Public beta announced · Product history",
+      "period": "May 2025",
+      "summary": "How can a reader follow a research answer back to files and web sources?",
+      "role": "I shaped the product workflow at DeepBrainz, connecting research planning with source review.",
+      "problem": "A single question can hide several distinct information needs. A file might explain an internal decision while a public page gives a newer date. A fluent summary can conceal the difference.",
+      "built": "Lexopedia combines query planning, retrieval from files and the web, reranking and evidence-led synthesis. The planner decomposes a question into searches. Retrieval collects candidates; reranking determines which material should inform the answer.",
+      "design": "Separate finding material from deciding what supports a claim. Consider a launch date: a roadmap gives intent, while a release notice records an announcement. Ranking both as relevant is reasonable. Treating them as interchangeable during synthesis loses the distinction the reader needs.",
+      "flow": [
+        "Plan queries",
+        "Files + web",
+        "Rerank",
+        "Synthesis"
+      ],
+      "evidence": "The public beta announcement dates to May 2025. The linked owner record documents the milestone and workflow. Implementation records are access-controlled.",
+      "limits": "A beta announcement says nothing about current availability, adoption or time saved. The example illustrates a design choice, not a measured product result.",
+      "next": "For a future evaluation, give reviewers conflicting sources and ask which claims they can verify without repeating the entire search.",
+      "links": {
+        "Lexopedia knowledge workbench": "https://about.lexopedia.in/workbench/",
+        "Owner record · beta chronology, not a live demo": "https://github.com/ArunkumarRamanan/arunkumarramanan.github.io/issues/4"
+      }
+    },
+    {
+      "slug": "universal-ai",
+      "title": "Universal AI / Universal Vision",
+      "status": "Historical programme",
+      "period": "2018 archive",
+      "summary": "What could vision, language and forecasting systems share?",
+      "role": "As a founder and research engineer, I framed the programme and explored its workstreams.",
+      "problem": "The early vision was to reuse learning infrastructure across very different applications. A recommendation system and a visual classifier may both rank candidates, but their inputs, labels and failure costs differ.",
+      "built": "The surviving repository contains a programme outline and short statements of intent. The broader workstreams covered computer vision, NLP, recommendation, forecasting and distributed machine learning. Universal Vision describes the visual strand of this historical work.",
+      "design": "My retrospective architecture sketch separates shared data handling from task-specific objectives. For a forecast, preserve time order; for images, check for near duplicates across splits. Both need a split policy, but sharing one random split would undermine the comparison. Distributed execution would be a separate infrastructure question.",
+      "flow": [
+        "Data",
+        "Split policy",
+        "Task model",
+        "Evaluation"
+      ],
+      "evidence": "The March 2018 commit fixes the historical text in time. Inspect the README and AutoAGI note: they describe aspirations rather than an executable training pipeline.",
+      "limits": "I cannot reconstruct a trained system or reproduce results from those notes. The sketch is an interpretation, not a recovered implementation.",
+      "next": "The first artifact I would want today is a versioned dataset split with a task-specific baseline.",
+      "links": {
+        "Universal-AI archive": "https://github.com/ArunkumarRamanan/Universal-AI",
+        "23 March 2018 · commit": "https://github.com/ArunkumarRamanan/Universal-AI/commit/475e93f9be944aaadebc3a2555387a2a1d791c7f"
+      }
+    }
+  ],
+  "taxonomy": {
+    "DeepBrainz AI & Labs": "Company and research organisation. Lexopedia is a research product; DeepBrainz-R is a model programme and R1 its release family.",
+    "AgentFoundry": "The Validation MVP covers review and verification. Hub is a related coordination concept. Autopilot is the Hermes-derived runtime product.",
+    "Frontier Security": "Active security design and development, separate from product qualification.",
+    "Harness / Labs": "Proposed evaluation methods. A protocol is not an executed benchmark.",
+    "Universal AI": "Historical programme, including Universal Vision. The archive predates the current company role."
+  },
+  "platform_bios": "docs/profiles/README.md"
+}

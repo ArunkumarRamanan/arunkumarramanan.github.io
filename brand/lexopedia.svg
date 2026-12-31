@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<title>Lexopedia • AI systems founder &amp; builder</title>
+<rect width="100%" height="100%" fill="#faf9f5"/>
+<g transform="scale(1.0)">
+<path d="M76 112H1124M76 514.0H1124" stroke="#142a35"/>
+<text x="76" y="86" font-family="Liberation Mono, monospace" font-size="23" fill="#006451">CASE STUDY    /    03</text>
+<text x="1080" y="86" font-family="Liberation Serif, Georgia, serif" font-size="24" fill="#006451">AV</text>
+<g transform="translate(956 310) scale(0.96)" stroke="#006451" fill="none" stroke-width="1.6">
+<path d="M-170 0H170M0 -170V170" opacity=".45"/>
+<ellipse rx="150" ry="48" transform="rotate(217)"/>
+<ellipse rx="150" ry="52" transform="rotate(223)"/>
+<ellipse rx="150" ry="56" transform="rotate(229)"/>
+<ellipse rx="150" ry="60" transform="rotate(235)"/>
+<ellipse rx="150" ry="64" transform="rotate(241)"/>
+<ellipse rx="150" ry="68" transform="rotate(247)"/>
+<ellipse rx="150" ry="72" transform="rotate(253)"/>
+<ellipse rx="150" ry="76" transform="rotate(259)"/>
+<ellipse rx="150" ry="80" transform="rotate(265)"/>
+<ellipse rx="150" ry="84" transform="rotate(271)"/>
+<ellipse rx="150" ry="88" transform="rotate(277)"/>
+<ellipse rx="150" ry="92" transform="rotate(283)"/>
+<ellipse rx="150" ry="96" transform="rotate(289)"/>
+<ellipse rx="150" ry="100" transform="rotate(295)"/>
+<ellipse rx="150" ry="104" transform="rotate(301)"/>
+<ellipse rx="150" ry="108" transform="rotate(307)"/>
+<ellipse rx="150" ry="112" transform="rotate(313)"/>
+<ellipse rx="150" ry="116" transform="rotate(319)"/>
+<ellipse rx="150" ry="120" transform="rotate(325)"/>
+<circle r="7" fill="#006451"/></g>
+<text x="72" y="344" font-family="Liberation Serif, Georgia, serif" font-size="103" fill="#142a35">Lexopedia</text>
+<text x="76" y="566.0" font-family="Lato, sans-serif" font-size="30" fill="#006451">Arunkumar Venkataramanan  •  AI systems founder &amp; builder</text>
+</g>
+</svg>
