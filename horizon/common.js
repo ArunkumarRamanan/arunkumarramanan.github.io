@@ -1,0 +1,6 @@
+(()=>{
+const links='About Research Models Engineering Products Ideas Professional Contact'.split(' ').map(label=>{const href=label==='Contact'?'professional.html#contact':label.toLowerCase()+'.html';return `<a href="${href}" ${location.pathname.endsWith('/'+href)?'aria-current="page"':''}>${label}</a>`}).join('');
+const brand=`<a class="signature" href="index.html"><svg width="34" height="32" viewBox="0 0 34 32" aria-hidden="true"><path fill="none" stroke="#3844dc" stroke-width="3" d="M2 27 12 5l10 22L32 5M9 27l7-15M18 5l7 15"/></svg>Arunkumar</a>`;
+customElements.define('site-nav',class extends HTMLElement{connectedCallback(){this.innerHTML=`<header>${brand}<button aria-expanded="false" aria-controls="primary-links">Menu +</button><nav id="primary-links" aria-label="Primary">${links}</nav></header>`;const b=this.querySelector('button');function toggle(open){b.setAttribute('aria-expanded',open);b.textContent=open?'Close −':'Menu +'}b.onclick=()=>toggle(b.getAttribute('aria-expanded')==='false');this.onkeydown=e=>{if(e.key==='Escape'){toggle(false);b.focus()}};this.querySelector('nav').onclick=()=>toggle(false)}});
+customElements.define('site-foot',class extends HTMLElement{connectedCallback(){this.innerHTML=`<footer>${brand}<nav aria-label="Footer">${links}</nav></footer>`}})
+})();

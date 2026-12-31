@@ -1,0 +1,10 @@
+@font-face{font-family:Horizon;src:url(source.woff2);font-weight:200 900;font-display:swap}
+:is(site-nav,site-foot){display:block;background:#faf8f3;color:#141625;font:500 16px/1.2 Horizon,sans-serif;letter-spacing:normal}
+site-nav header,site-foot footer{display:flex;align-items:center;justify-content:space-between;padding:16px 5vw;flex-wrap:wrap;border-bottom:1px solid #14162529}
+site-foot footer{padding-block:44px;gap:20px}
+:is(site-nav,site-foot) nav{display:flex;gap:2vw;flex-wrap:wrap}
+:is(site-nav,site-foot) a,site-nav button{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;color:inherit;font:inherit}
+:is(site-nav,site-foot) .signature{gap:10px;font-weight:650;font-size:22px;letter-spacing:-.04em}
+:is(site-nav,site-foot) a:is(:hover,[aria-current],:last-child:not(.signature)){color:#3844dc;text-decoration:underline;text-underline-offset:5px}
+site-nav button{display:none;border:none;background:none;cursor:pointer}
+@media(max-width:1050px){site-nav button{display:block}site-nav button[aria-expanded=false]+nav{display:none}:is(site-nav,site-foot) nav{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:0}site-nav header{padding-block:9px}}
