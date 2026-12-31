@@ -1,0 +1,2069 @@
+{
+  "results": [
+    {
+      "url": "http://127.0.0.1:4784/",
+      "width": 375,
+      "issues": [],
+      "h1": 1,
+      "title": "Arunkumar Venkataramanan | AI Systems Founder & Builder",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/work/agentfoundry/",
+        "http://127.0.0.1:4784/work/agentfoundry/",
+        "http://127.0.0.1:4784/work/deepbrainz-r/",
+        "http://127.0.0.1:4784/work/lexopedia/",
+        "http://127.0.0.1:4784/work/universal-ai/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/experience/#education",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz",
+        "http://127.0.0.1:4784/work/lexopedia/",
+        "http://127.0.0.1:4784/work/#map",
+        "http://127.0.0.1:4784/contact/",
+        "mailto:arunkumarramanan@deepbrainz.com",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main",
+        "about-me",
+        "tab-content-1",
+        "tab-1",
+        "tab-content-2",
+        "tab-2",
+        "tab-content-3",
+        "tab-3",
+        "tab-content-4",
+        "tab-4",
+        "tab-content-5",
+        "tab-5"
+      ],
+      "schema": [
+        "Person",
+        "WebSite"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/work/",
+      "width": 375,
+      "issues": [],
+      "h1": 1,
+      "title": "Selected case studies · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/work/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/work/agentfoundry/",
+        "http://127.0.0.1:4784/work/deepbrainz-r/",
+        "http://127.0.0.1:4784/work/lexopedia/",
+        "http://127.0.0.1:4784/work/universal-ai/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main",
+        "tab-content-2",
+        "tab-2",
+        "map"
+      ],
+      "schema": [
+        "WebPage"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/research/",
+      "width": 375,
+      "issues": [],
+      "h1": 1,
+      "title": "Research · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/research/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/work/deepbrainz-r/",
+        "https://huggingface.co/DeepBrainz/DeepBrainz-R1-4B",
+        "https://huggingface.co/DeepBrainz/DeepBrainz-R1-2B",
+        "https://huggingface.co/DeepBrainz/DeepBrainz-R1-0.6B-v2",
+        "https://huggingface.co/DeepBrainz/DeepBrainz-R1-0.6B-8K-Exp-ckpt",
+        "http://127.0.0.1:4784/work/agentfoundry/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main"
+      ],
+      "schema": [
+        "WebPage"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/writing/",
+      "width": 375,
+      "issues": [],
+      "h1": 1,
+      "title": "Writing · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/writing/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "https://theproductthinking.wordpress.com/2022/08/15/product-launch-success-steps/",
+        "https://theproductthinking.wordpress.com/2022/07/16/lean-and-agile-product-success-devops/",
+        "http://127.0.0.1:4784/work/deepbrainz-r/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main"
+      ],
+      "schema": [
+        "WebPage"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/experience/",
+      "width": 375,
+      "issues": [],
+      "h1": 1,
+      "title": "Experience · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/experience/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main",
+        "education"
+      ],
+      "schema": [
+        "WebPage"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/resume/",
+      "width": 375,
+      "issues": [],
+      "h1": 1,
+      "title": "Résumé · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/resume/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/CV.pdf",
+        "mailto:arunkumarramanan@deepbrainz.com",
+        "http://127.0.0.1:4784/work/agentfoundry/",
+        "http://127.0.0.1:4784/work/deepbrainz-r/",
+        "http://127.0.0.1:4784/work/lexopedia/",
+        "http://127.0.0.1:4784/work/universal-ai/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main",
+        "tab-content-2",
+        "tab-2"
+      ],
+      "schema": [
+        "WebPage"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/contact/",
+      "width": 375,
+      "issues": [],
+      "h1": 1,
+      "title": "Contact · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/contact/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "mailto:arunkumarramanan@deepbrainz.com",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz",
+        "http://127.0.0.1:4784/work/lexopedia/",
+        "http://127.0.0.1:4784/work/#map",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main"
+      ],
+      "schema": [
+        "WebPage"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/work/agentfoundry/",
+      "width": 375,
+      "issues": [],
+      "h1": 1,
+      "title": "AgentFoundry & Autopilot · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/work/agentfoundry/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "https://docs.agentfoundry.in/proof",
+        "https://docs.agentfoundry.in/runtime",
+        "http://127.0.0.1:4784/work/deepbrainz-r/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main"
+      ],
+      "schema": [
+        "Article"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/work/deepbrainz-r/",
+      "width": 375,
+      "issues": [],
+      "h1": 1,
+      "title": "DeepBrainz-R / R1 · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/work/deepbrainz-r/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "https://huggingface.co/DeepBrainz/DeepBrainz-R1-4B",
+        "https://huggingface.co/DeepBrainz/DeepBrainz-R1-2B",
+        "https://huggingface.co/DeepBrainz/DeepBrainz-R1-0.6B-v2",
+        "https://huggingface.co/DeepBrainz/DeepBrainz-R1-0.6B-8K-Exp-ckpt",
+        "http://127.0.0.1:4784/work/lexopedia/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main"
+      ],
+      "schema": [
+        "Article"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/work/lexopedia/",
+      "width": 375,
+      "issues": [],
+      "h1": 1,
+      "title": "Lexopedia AI · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/work/lexopedia/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "https://about.lexopedia.in/workbench/",
+        "https://github.com/ArunkumarRamanan/arunkumarramanan.github.io/issues/4",
+        "http://127.0.0.1:4784/work/universal-ai/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main"
+      ],
+      "schema": [
+        "Article"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/work/universal-ai/",
+      "width": 375,
+      "issues": [],
+      "h1": 1,
+      "title": "Universal AI / Universal Vision · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/work/universal-ai/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan/Universal-AI",
+        "https://github.com/ArunkumarRamanan/Universal-AI/commit/475e93f9be944aaadebc3a2555387a2a1d791c7f",
+        "http://127.0.0.1:4784/work/agentfoundry/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main"
+      ],
+      "schema": [
+        "Article"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/about/",
+      "width": 375,
+      "issues": [],
+      "h1": 1,
+      "title": "About me · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/about/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main"
+      ],
+      "schema": [
+        "WebPage"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/skills/",
+      "width": 375,
+      "issues": [],
+      "h1": 1,
+      "title": "Technical areas · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/skills/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/work/agentfoundry/",
+        "http://127.0.0.1:4784/work/deepbrainz-r/",
+        "http://127.0.0.1:4784/work/lexopedia/",
+        "http://127.0.0.1:4784/work/universal-ai/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main",
+        "tab-content-2",
+        "tab-2"
+      ],
+      "schema": [
+        "WebPage"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/",
+      "width": 768,
+      "issues": [],
+      "h1": 1,
+      "title": "Arunkumar Venkataramanan | AI Systems Founder & Builder",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/work/agentfoundry/",
+        "http://127.0.0.1:4784/work/agentfoundry/",
+        "http://127.0.0.1:4784/work/deepbrainz-r/",
+        "http://127.0.0.1:4784/work/lexopedia/",
+        "http://127.0.0.1:4784/work/universal-ai/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/experience/#education",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz",
+        "http://127.0.0.1:4784/work/lexopedia/",
+        "http://127.0.0.1:4784/work/#map",
+        "http://127.0.0.1:4784/contact/",
+        "mailto:arunkumarramanan@deepbrainz.com",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main",
+        "about-me",
+        "tab-content-1",
+        "tab-1",
+        "tab-content-2",
+        "tab-2",
+        "tab-content-3",
+        "tab-3",
+        "tab-content-4",
+        "tab-4",
+        "tab-content-5",
+        "tab-5"
+      ],
+      "schema": [
+        "Person",
+        "WebSite"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/work/",
+      "width": 768,
+      "issues": [],
+      "h1": 1,
+      "title": "Selected case studies · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/work/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/work/agentfoundry/",
+        "http://127.0.0.1:4784/work/deepbrainz-r/",
+        "http://127.0.0.1:4784/work/lexopedia/",
+        "http://127.0.0.1:4784/work/universal-ai/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main",
+        "tab-content-2",
+        "tab-2",
+        "map"
+      ],
+      "schema": [
+        "WebPage"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/research/",
+      "width": 768,
+      "issues": [],
+      "h1": 1,
+      "title": "Research · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/research/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/work/deepbrainz-r/",
+        "https://huggingface.co/DeepBrainz/DeepBrainz-R1-4B",
+        "https://huggingface.co/DeepBrainz/DeepBrainz-R1-2B",
+        "https://huggingface.co/DeepBrainz/DeepBrainz-R1-0.6B-v2",
+        "https://huggingface.co/DeepBrainz/DeepBrainz-R1-0.6B-8K-Exp-ckpt",
+        "http://127.0.0.1:4784/work/agentfoundry/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main"
+      ],
+      "schema": [
+        "WebPage"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/writing/",
+      "width": 768,
+      "issues": [],
+      "h1": 1,
+      "title": "Writing · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/writing/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "https://theproductthinking.wordpress.com/2022/08/15/product-launch-success-steps/",
+        "https://theproductthinking.wordpress.com/2022/07/16/lean-and-agile-product-success-devops/",
+        "http://127.0.0.1:4784/work/deepbrainz-r/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main"
+      ],
+      "schema": [
+        "WebPage"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/experience/",
+      "width": 768,
+      "issues": [],
+      "h1": 1,
+      "title": "Experience · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/experience/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main",
+        "education"
+      ],
+      "schema": [
+        "WebPage"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/resume/",
+      "width": 768,
+      "issues": [],
+      "h1": 1,
+      "title": "Résumé · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/resume/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/CV.pdf",
+        "mailto:arunkumarramanan@deepbrainz.com",
+        "http://127.0.0.1:4784/work/agentfoundry/",
+        "http://127.0.0.1:4784/work/deepbrainz-r/",
+        "http://127.0.0.1:4784/work/lexopedia/",
+        "http://127.0.0.1:4784/work/universal-ai/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main",
+        "tab-content-2",
+        "tab-2"
+      ],
+      "schema": [
+        "WebPage"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/contact/",
+      "width": 768,
+      "issues": [],
+      "h1": 1,
+      "title": "Contact · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/contact/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "mailto:arunkumarramanan@deepbrainz.com",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz",
+        "http://127.0.0.1:4784/work/lexopedia/",
+        "http://127.0.0.1:4784/work/#map",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main"
+      ],
+      "schema": [
+        "WebPage"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/work/agentfoundry/",
+      "width": 768,
+      "issues": [],
+      "h1": 1,
+      "title": "AgentFoundry & Autopilot · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/work/agentfoundry/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "https://docs.agentfoundry.in/proof",
+        "https://docs.agentfoundry.in/runtime",
+        "http://127.0.0.1:4784/work/deepbrainz-r/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main"
+      ],
+      "schema": [
+        "Article"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/work/deepbrainz-r/",
+      "width": 768,
+      "issues": [],
+      "h1": 1,
+      "title": "DeepBrainz-R / R1 · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/work/deepbrainz-r/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "https://huggingface.co/DeepBrainz/DeepBrainz-R1-4B",
+        "https://huggingface.co/DeepBrainz/DeepBrainz-R1-2B",
+        "https://huggingface.co/DeepBrainz/DeepBrainz-R1-0.6B-v2",
+        "https://huggingface.co/DeepBrainz/DeepBrainz-R1-0.6B-8K-Exp-ckpt",
+        "http://127.0.0.1:4784/work/lexopedia/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main"
+      ],
+      "schema": [
+        "Article"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/work/lexopedia/",
+      "width": 768,
+      "issues": [],
+      "h1": 1,
+      "title": "Lexopedia AI · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/work/lexopedia/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "https://about.lexopedia.in/workbench/",
+        "https://github.com/ArunkumarRamanan/arunkumarramanan.github.io/issues/4",
+        "http://127.0.0.1:4784/work/universal-ai/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main"
+      ],
+      "schema": [
+        "Article"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/work/universal-ai/",
+      "width": 768,
+      "issues": [],
+      "h1": 1,
+      "title": "Universal AI / Universal Vision · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/work/universal-ai/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan/Universal-AI",
+        "https://github.com/ArunkumarRamanan/Universal-AI/commit/475e93f9be944aaadebc3a2555387a2a1d791c7f",
+        "http://127.0.0.1:4784/work/agentfoundry/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main"
+      ],
+      "schema": [
+        "Article"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/about/",
+      "width": 768,
+      "issues": [],
+      "h1": 1,
+      "title": "About me · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/about/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main"
+      ],
+      "schema": [
+        "WebPage"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/skills/",
+      "width": 768,
+      "issues": [],
+      "h1": 1,
+      "title": "Technical areas · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/skills/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/work/agentfoundry/",
+        "http://127.0.0.1:4784/work/deepbrainz-r/",
+        "http://127.0.0.1:4784/work/lexopedia/",
+        "http://127.0.0.1:4784/work/universal-ai/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main",
+        "tab-content-2",
+        "tab-2"
+      ],
+      "schema": [
+        "WebPage"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/",
+      "width": 1024,
+      "issues": [],
+      "h1": 1,
+      "title": "Arunkumar Venkataramanan | AI Systems Founder & Builder",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/work/agentfoundry/",
+        "http://127.0.0.1:4784/work/agentfoundry/",
+        "http://127.0.0.1:4784/work/deepbrainz-r/",
+        "http://127.0.0.1:4784/work/lexopedia/",
+        "http://127.0.0.1:4784/work/universal-ai/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/experience/#education",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz",
+        "http://127.0.0.1:4784/work/lexopedia/",
+        "http://127.0.0.1:4784/work/#map",
+        "http://127.0.0.1:4784/contact/",
+        "mailto:arunkumarramanan@deepbrainz.com",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main",
+        "about-me",
+        "tab-content-1",
+        "tab-1",
+        "tab-content-2",
+        "tab-2",
+        "tab-content-3",
+        "tab-3",
+        "tab-content-4",
+        "tab-4",
+        "tab-content-5",
+        "tab-5"
+      ],
+      "schema": [
+        "Person",
+        "WebSite"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/work/",
+      "width": 1024,
+      "issues": [],
+      "h1": 1,
+      "title": "Selected case studies · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/work/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/work/agentfoundry/",
+        "http://127.0.0.1:4784/work/deepbrainz-r/",
+        "http://127.0.0.1:4784/work/lexopedia/",
+        "http://127.0.0.1:4784/work/universal-ai/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main",
+        "tab-content-2",
+        "tab-2",
+        "map"
+      ],
+      "schema": [
+        "WebPage"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/research/",
+      "width": 1024,
+      "issues": [],
+      "h1": 1,
+      "title": "Research · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/research/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/work/deepbrainz-r/",
+        "https://huggingface.co/DeepBrainz/DeepBrainz-R1-4B",
+        "https://huggingface.co/DeepBrainz/DeepBrainz-R1-2B",
+        "https://huggingface.co/DeepBrainz/DeepBrainz-R1-0.6B-v2",
+        "https://huggingface.co/DeepBrainz/DeepBrainz-R1-0.6B-8K-Exp-ckpt",
+        "http://127.0.0.1:4784/work/agentfoundry/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main"
+      ],
+      "schema": [
+        "WebPage"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/writing/",
+      "width": 1024,
+      "issues": [],
+      "h1": 1,
+      "title": "Writing · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/writing/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "https://theproductthinking.wordpress.com/2022/08/15/product-launch-success-steps/",
+        "https://theproductthinking.wordpress.com/2022/07/16/lean-and-agile-product-success-devops/",
+        "http://127.0.0.1:4784/work/deepbrainz-r/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main"
+      ],
+      "schema": [
+        "WebPage"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/experience/",
+      "width": 1024,
+      "issues": [],
+      "h1": 1,
+      "title": "Experience · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/experience/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main",
+        "education"
+      ],
+      "schema": [
+        "WebPage"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/resume/",
+      "width": 1024,
+      "issues": [],
+      "h1": 1,
+      "title": "Résumé · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/resume/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/CV.pdf",
+        "mailto:arunkumarramanan@deepbrainz.com",
+        "http://127.0.0.1:4784/work/agentfoundry/",
+        "http://127.0.0.1:4784/work/deepbrainz-r/",
+        "http://127.0.0.1:4784/work/lexopedia/",
+        "http://127.0.0.1:4784/work/universal-ai/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main",
+        "tab-content-2",
+        "tab-2"
+      ],
+      "schema": [
+        "WebPage"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/contact/",
+      "width": 1024,
+      "issues": [],
+      "h1": 1,
+      "title": "Contact · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/contact/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "mailto:arunkumarramanan@deepbrainz.com",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz",
+        "http://127.0.0.1:4784/work/lexopedia/",
+        "http://127.0.0.1:4784/work/#map",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main"
+      ],
+      "schema": [
+        "WebPage"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/work/agentfoundry/",
+      "width": 1024,
+      "issues": [],
+      "h1": 1,
+      "title": "AgentFoundry & Autopilot · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/work/agentfoundry/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "https://docs.agentfoundry.in/proof",
+        "https://docs.agentfoundry.in/runtime",
+        "http://127.0.0.1:4784/work/deepbrainz-r/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main"
+      ],
+      "schema": [
+        "Article"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/work/deepbrainz-r/",
+      "width": 1024,
+      "issues": [],
+      "h1": 1,
+      "title": "DeepBrainz-R / R1 · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/work/deepbrainz-r/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "https://huggingface.co/DeepBrainz/DeepBrainz-R1-4B",
+        "https://huggingface.co/DeepBrainz/DeepBrainz-R1-2B",
+        "https://huggingface.co/DeepBrainz/DeepBrainz-R1-0.6B-v2",
+        "https://huggingface.co/DeepBrainz/DeepBrainz-R1-0.6B-8K-Exp-ckpt",
+        "http://127.0.0.1:4784/work/lexopedia/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main"
+      ],
+      "schema": [
+        "Article"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/work/lexopedia/",
+      "width": 1024,
+      "issues": [],
+      "h1": 1,
+      "title": "Lexopedia AI · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/work/lexopedia/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "https://about.lexopedia.in/workbench/",
+        "https://github.com/ArunkumarRamanan/arunkumarramanan.github.io/issues/4",
+        "http://127.0.0.1:4784/work/universal-ai/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main"
+      ],
+      "schema": [
+        "Article"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/work/universal-ai/",
+      "width": 1024,
+      "issues": [],
+      "h1": 1,
+      "title": "Universal AI / Universal Vision · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/work/universal-ai/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan/Universal-AI",
+        "https://github.com/ArunkumarRamanan/Universal-AI/commit/475e93f9be944aaadebc3a2555387a2a1d791c7f",
+        "http://127.0.0.1:4784/work/agentfoundry/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main"
+      ],
+      "schema": [
+        "Article"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/about/",
+      "width": 1024,
+      "issues": [],
+      "h1": 1,
+      "title": "About me · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/about/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main"
+      ],
+      "schema": [
+        "WebPage"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/skills/",
+      "width": 1024,
+      "issues": [],
+      "h1": 1,
+      "title": "Technical areas · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/skills/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/work/agentfoundry/",
+        "http://127.0.0.1:4784/work/deepbrainz-r/",
+        "http://127.0.0.1:4784/work/lexopedia/",
+        "http://127.0.0.1:4784/work/universal-ai/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main",
+        "tab-content-2",
+        "tab-2"
+      ],
+      "schema": [
+        "WebPage"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/",
+      "width": 1440,
+      "issues": [],
+      "h1": 1,
+      "title": "Arunkumar Venkataramanan | AI Systems Founder & Builder",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/work/agentfoundry/",
+        "http://127.0.0.1:4784/work/agentfoundry/",
+        "http://127.0.0.1:4784/work/deepbrainz-r/",
+        "http://127.0.0.1:4784/work/lexopedia/",
+        "http://127.0.0.1:4784/work/universal-ai/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/experience/#education",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz",
+        "http://127.0.0.1:4784/work/lexopedia/",
+        "http://127.0.0.1:4784/work/#map",
+        "http://127.0.0.1:4784/contact/",
+        "mailto:arunkumarramanan@deepbrainz.com",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main",
+        "about-me",
+        "tab-content-1",
+        "tab-1",
+        "tab-content-2",
+        "tab-2",
+        "tab-content-3",
+        "tab-3",
+        "tab-content-4",
+        "tab-4",
+        "tab-content-5",
+        "tab-5"
+      ],
+      "schema": [
+        "Person",
+        "WebSite"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/work/",
+      "width": 1440,
+      "issues": [],
+      "h1": 1,
+      "title": "Selected case studies · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/work/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/work/agentfoundry/",
+        "http://127.0.0.1:4784/work/deepbrainz-r/",
+        "http://127.0.0.1:4784/work/lexopedia/",
+        "http://127.0.0.1:4784/work/universal-ai/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main",
+        "tab-content-2",
+        "tab-2",
+        "map"
+      ],
+      "schema": [
+        "WebPage"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/research/",
+      "width": 1440,
+      "issues": [],
+      "h1": 1,
+      "title": "Research · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/research/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/work/deepbrainz-r/",
+        "https://huggingface.co/DeepBrainz/DeepBrainz-R1-4B",
+        "https://huggingface.co/DeepBrainz/DeepBrainz-R1-2B",
+        "https://huggingface.co/DeepBrainz/DeepBrainz-R1-0.6B-v2",
+        "https://huggingface.co/DeepBrainz/DeepBrainz-R1-0.6B-8K-Exp-ckpt",
+        "http://127.0.0.1:4784/work/agentfoundry/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main"
+      ],
+      "schema": [
+        "WebPage"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/writing/",
+      "width": 1440,
+      "issues": [],
+      "h1": 1,
+      "title": "Writing · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/writing/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "https://theproductthinking.wordpress.com/2022/08/15/product-launch-success-steps/",
+        "https://theproductthinking.wordpress.com/2022/07/16/lean-and-agile-product-success-devops/",
+        "http://127.0.0.1:4784/work/deepbrainz-r/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main"
+      ],
+      "schema": [
+        "WebPage"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/experience/",
+      "width": 1440,
+      "issues": [],
+      "h1": 1,
+      "title": "Experience · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/experience/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main",
+        "education"
+      ],
+      "schema": [
+        "WebPage"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/resume/",
+      "width": 1440,
+      "issues": [],
+      "h1": 1,
+      "title": "Résumé · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/resume/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/CV.pdf",
+        "mailto:arunkumarramanan@deepbrainz.com",
+        "http://127.0.0.1:4784/work/agentfoundry/",
+        "http://127.0.0.1:4784/work/deepbrainz-r/",
+        "http://127.0.0.1:4784/work/lexopedia/",
+        "http://127.0.0.1:4784/work/universal-ai/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main",
+        "tab-content-2",
+        "tab-2"
+      ],
+      "schema": [
+        "WebPage"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/contact/",
+      "width": 1440,
+      "issues": [],
+      "h1": 1,
+      "title": "Contact · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/contact/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "mailto:arunkumarramanan@deepbrainz.com",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz",
+        "http://127.0.0.1:4784/work/lexopedia/",
+        "http://127.0.0.1:4784/work/#map",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main"
+      ],
+      "schema": [
+        "WebPage"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/work/agentfoundry/",
+      "width": 1440,
+      "issues": [],
+      "h1": 1,
+      "title": "AgentFoundry & Autopilot · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/work/agentfoundry/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "https://docs.agentfoundry.in/proof",
+        "https://docs.agentfoundry.in/runtime",
+        "http://127.0.0.1:4784/work/deepbrainz-r/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main"
+      ],
+      "schema": [
+        "Article"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/work/deepbrainz-r/",
+      "width": 1440,
+      "issues": [],
+      "h1": 1,
+      "title": "DeepBrainz-R / R1 · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/work/deepbrainz-r/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "https://huggingface.co/DeepBrainz/DeepBrainz-R1-4B",
+        "https://huggingface.co/DeepBrainz/DeepBrainz-R1-2B",
+        "https://huggingface.co/DeepBrainz/DeepBrainz-R1-0.6B-v2",
+        "https://huggingface.co/DeepBrainz/DeepBrainz-R1-0.6B-8K-Exp-ckpt",
+        "http://127.0.0.1:4784/work/lexopedia/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main"
+      ],
+      "schema": [
+        "Article"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/work/lexopedia/",
+      "width": 1440,
+      "issues": [],
+      "h1": 1,
+      "title": "Lexopedia AI · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/work/lexopedia/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "https://about.lexopedia.in/workbench/",
+        "https://github.com/ArunkumarRamanan/arunkumarramanan.github.io/issues/4",
+        "http://127.0.0.1:4784/work/universal-ai/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main"
+      ],
+      "schema": [
+        "Article"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/work/universal-ai/",
+      "width": 1440,
+      "issues": [],
+      "h1": 1,
+      "title": "Universal AI / Universal Vision · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/work/universal-ai/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan/Universal-AI",
+        "https://github.com/ArunkumarRamanan/Universal-AI/commit/475e93f9be944aaadebc3a2555387a2a1d791c7f",
+        "http://127.0.0.1:4784/work/agentfoundry/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main"
+      ],
+      "schema": [
+        "Article"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/about/",
+      "width": 1440,
+      "issues": [],
+      "h1": 1,
+      "title": "About me · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/about/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main"
+      ],
+      "schema": [
+        "WebPage"
+      ],
+      "meta": true,
+      "images": true
+    },
+    {
+      "url": "http://127.0.0.1:4784/skills/",
+      "width": 1440,
+      "issues": [],
+      "h1": 1,
+      "title": "Technical areas · Arunkumar Venkataramanan",
+      "overflow": false,
+      "links": [
+        "http://127.0.0.1:4784/skills/#main",
+        "http://127.0.0.1:4784/",
+        "http://127.0.0.1:4784/work/",
+        "http://127.0.0.1:4784/research/",
+        "http://127.0.0.1:4784/writing/",
+        "http://127.0.0.1:4784/experience/",
+        "http://127.0.0.1:4784/resume/",
+        "http://127.0.0.1:4784/contact/",
+        "http://127.0.0.1:4784/work/agentfoundry/",
+        "http://127.0.0.1:4784/work/deepbrainz-r/",
+        "http://127.0.0.1:4784/work/lexopedia/",
+        "http://127.0.0.1:4784/work/universal-ai/",
+        "http://127.0.0.1:4784/about/",
+        "http://127.0.0.1:4784/skills/",
+        "http://127.0.0.1:4784/contact/",
+        "https://github.com/ArunkumarRamanan",
+        "https://huggingface.co/DeepBrainz"
+      ],
+      "ids": [
+        "main",
+        "tab-content-2",
+        "tab-2"
+      ],
+      "schema": [
+        "WebPage"
+      ],
+      "meta": true,
+      "images": true
+    }
+  ],
+  "errors": [],
+  "external": [
+    "https://github.com/ArunkumarRamanan",
+    "https://huggingface.co/DeepBrainz",
+    "https://huggingface.co/DeepBrainz/DeepBrainz-R1-4B",
+    "https://huggingface.co/DeepBrainz/DeepBrainz-R1-2B",
+    "https://huggingface.co/DeepBrainz/DeepBrainz-R1-0.6B-v2",
+    "https://huggingface.co/DeepBrainz/DeepBrainz-R1-0.6B-8K-Exp-ckpt",
+    "https://theproductthinking.wordpress.com/2022/08/15/product-launch-success-steps/",
+    "https://theproductthinking.wordpress.com/2022/07/16/lean-and-agile-product-success-devops/",
+    "https://docs.agentfoundry.in/proof",
+    "https://docs.agentfoundry.in/runtime",
+    "https://about.lexopedia.in/workbench/",
+    "https://github.com/ArunkumarRamanan/arunkumarramanan.github.io/issues/4",
+    "https://github.com/ArunkumarRamanan/Universal-AI",
+    "https://github.com/ArunkumarRamanan/Universal-AI/commit/475e93f9be944aaadebc3a2555387a2a1d791c7f"
+  ]
+}

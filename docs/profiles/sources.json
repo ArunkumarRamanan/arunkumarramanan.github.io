@@ -1,0 +1,401 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://twitter.com/arunkumar_bvr",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 2,
+      "url": "https://github.com/arunkumarramanan",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 3,
+      "url": "https://linkedin.com/in/arunkumarramanan",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 4,
+      "url": "https://www.kaggle.com/arunkumarramanan",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 5,
+      "url": "https://arunkumarblog.medium.com",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 6,
+      "url": "https://deepbrainz.com",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 7,
+      "url": "https://about.me/arunkumarramanan",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 8,
+      "url": "https://facebook.com/arunkumarramanan",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 9,
+      "url": "https://instagram.com/arunkumarramanan",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 10,
+      "url": "https://huggingface.co/api/models?search=DeepBrainz",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 11,
+      "url": "https://huggingface.co/ArunkumarRamanan",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 12,
+      "url": "https://arunkumarramanan.github.io",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 13,
+      "url": "https://www.python.org/nominations/elections/2020-python-software-foundation-board/nominees",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 14,
+      "url": "https://www.python.org/nominations/elections/2021-python-software-foundation-board/nominees",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 15,
+      "url": "https://www.python.org/nominations/elections/2022-python-software-foundation-board/nominees",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 16,
+      "url": "https://www.python.org/nominations/elections/2023-python-software-foundation-board/nominees",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 17,
+      "url": "https://huggingface.co/ArunkumarVR",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 18,
+      "url": "https://huggingface.co/DeepBrainz",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 19,
+      "url": "https://huggingface.co/ArunkumarVR/DeepBrainz-R0-Qwen-0.5B-Lora-Sanity",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 20,
+      "url": "https://huggingface.co/ArunkumarVR/DeepBrainz-SmolLM3-Mid-Sanity",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 21,
+      "url": "https://huggingface.co/DeepBrainz/DeepBrainz-R1-0.6B-Exp",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 22,
+      "url": "https://huggingface.co/DeepBrainz/DeepBrainz-R1-2B-16K",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 23,
+      "url": "https://huggingface.co/DeepBrainz/DeepBrainz-R1-4B-16K",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 24,
+      "url": "https://huggingface.co/DeepBrainz/DeepBrainz-R1-4B-Exp-40K-ckpt",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 25,
+      "url": "https://huggingface.co/DeepBrainz/DeepBrainz-R1-0.6B-8K-Exp-ckpt",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 26,
+      "url": "https://huggingface.co/DeepBrainz/DeepBrainz-R1-0.6B-40K-ckpt",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 27,
+      "url": "https://huggingface.co/DeepBrainz/DeepBrainz-R1-2B-40K-ckpt",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 28,
+      "url": "https://huggingface.co/DeepBrainz/DeepBrainz-R1-0.6B-8K-ckpt",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 29,
+      "url": "https://huggingface.co/DeepBrainz/DeepBrainz-R1-0.6B-ckpt",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 30,
+      "url": "https://huggingface.co/DeepBrainz/DeepBrainz-R1-0.6B-v2-ckpt",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 31,
+      "url": "https://huggingface.co/DeepBrainz/DeepBrainz-R1-2B-16K-ckpt",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 32,
+      "url": "https://huggingface.co/DeepBrainz/DeepBrainz-R1-4B-16K-ckpt",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 33,
+      "url": "https://huggingface.co/DeepBrainz/DeepBrainz-R1-0.6B-16K-ckpt",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 34,
+      "url": "https://huggingface.co/DeepBrainz/DeepBrainz-R1-0.6B-v2",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 35,
+      "url": "https://huggingface.co/DeepBrainz/DeepBrainz-R1-0.6B-40K",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 36,
+      "url": "https://huggingface.co/DeepBrainz/DeepBrainz-R1-0.6B-8K",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 37,
+      "url": "https://huggingface.co/DeepBrainz/DeepBrainz-R1-0.6B-16K",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 38,
+      "url": "https://huggingface.co/DeepBrainz/DeepBrainz-R1-2B-40K",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 39,
+      "url": "https://huggingface.co/DeepBrainz/DeepBrainz-R1-0.6B-8K-Exp",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 40,
+      "url": "https://huggingface.co/DeepBrainz/DeepBrainz-R1-0.6B",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 41,
+      "url": "https://huggingface.co/DeepBrainz/DeepBrainz-R1-4B-40K",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 42,
+      "url": "https://huggingface.co/DeepBrainz/DeepBrainz-R1-4B",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 43,
+      "url": "https://huggingface.co/DeepBrainz/DeepBrainz-R1-2B",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 44,
+      "url": "Restricted platform repository — URL withheld",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 45,
+      "url": "Restricted runtime repository — URL withheld",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 46,
+      "url": "https://pub.orcid.org/v3.0/search/?q=given-names:Arunkumar%20AND%20family-name:Venkataramanan",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 47,
+      "url": "https://linkedin.com/in/arunkumarramanan/recent-activity/all",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 48,
+      "url": "https://gravatar.com/arunkumarramanan",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 49,
+      "url": "https://about.lexopedia.in",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 50,
+      "url": "https://pub.orcid.org/v3.0/0000-0001-7431-7471/record",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 51,
+      "url": "https://orcid.org/0000-0001-7431-7471",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 52,
+      "url": "https://medium.com/@arunkumarblog",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 53,
+      "url": "https://www.agentfoundry.in",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 54,
+      "url": "https://labs.deepbrainz.com",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 55,
+      "url": "https://archive.deepbrainz.com",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 56,
+      "url": "https://docs.agentfoundry.in",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 57,
+      "url": "https://deepbrainz.com/contact",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 58,
+      "url": "https://github.com/ArunkumarRamanan/arunkumarramanan.github.io/issues/4",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 59,
+      "url": "https://github.com/ArunkumarRamanan/arunkumarramanan.github.io/blob/5683088/index.html",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 60,
+      "url": "https://x.com/arunkumar_bvr",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 61,
+      "url": "https://www.youtube.com/user/arunkumarramanan",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 62,
+      "url": "https://www.flickr.com/people/arunkumar16791",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 63,
+      "url": "https://theproductthinking.wordpress.com",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 64,
+      "url": "https://www.goodreads.com/user/show/15810080-arunkumar-ramanan",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 65,
+      "url": "https://pub.orcid.org/v3.0/0009-0002-3034-8406/record",
+      "title": "",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": 66,
+      "url": "https://www.linkedin.com/in/arunkumarramanan",
+      "title": "",
+      "accessed": "2026-12-31"
+    }
+  ]
+}
